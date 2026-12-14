@@ -1,3 +1,6 @@
+[B][COLOR ffc75453]15.12.2026[/COLOR][/B]-Version 2.0.42
+-New build Debrid-luc_kodi(skin AeonNox Silvo luc_mod-KODI 22 RC2)v.1
+-New build Debrid-luc_kodi(skin Lucent KODI 22 RC2)v.1
 [B][COLOR ffc75453]06.09.2026[/COLOR][/B]-Version 2.0.41
 -Update build luc_kodi-sub.RO(skin AeonNox Silvo luc_mod-KODI 21.3)to v.3
 -New build Just-Free-sub.RO(skin Nimbus+ KODI 21.3)v.1
