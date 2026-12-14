@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <builds>
 
+<build>
+     <name>[COLOR fffe9900]---- Debrid-KODI 22 Builds ----[/COLOR]</name>
+     <kodi>K22</kodi>
+     <url>http://</url>
+     <icon>https://apoyotech.github.io/luc_kodi.wizard/pictures/Imagen-1.jpg</icon>
+     <fanart>https://apoyotech.github.io/luc_kodi.wizard/pictures/Imagen-1.jpg</fanart>
+     <description>luc_kodi.backups</description>
+</build>
+     
+
+  <build>
+      <name>[COLOR fff4f4f4]Debrid-luc_kodi(skin AeonNox Silvo luc_mod-KODI 22 RC2)[/COLOR]</name>     
+      <version>1.0</version>
+      <kodi>K22</kodi>    
+      <size>186MB</size> 
+      <url>https://github.com/apoyotech/luc_kodi.backups/releases/download/v.1.0.0/Debrid-luc_kodi.skin.AeonNox.Silvo-luc_mod-KODI.22RC2.v1.zip</url>     
+      <icon>https://apoyotech.github.io/luc_kodi.backups/pictures/Screenshot_20261214_231458_Kodi.jpg</icon>
+      <fanart>https://apoyotech.github.io/luc_kodi.backups/pictures/Screenshot_20261214_231458_Kodi.jpg</fanart>
+      <description>[COLOR ffc75453]Work with Debrid subscription only[/COLOR]</description>
+</build>   
+     
+     
+    <build>
+      <name>[COLOR fff4f4f4]Debrid-luc_kodi(skin Lucent-KODI 22 RC2)[/COLOR]</name>     
+      <version>1.0</version>
+      <kodi>K22</kodi>    
+      <size>107MB</size> 
+      <url>https://github.com/apoyotech/luc_kodi.backups/releases/download/v.1.0.0/Debrid-luc_kodi.skin.Lucent-KODI.22.RC2.v.1.zip</url>     
+      <icon>https://apoyotech.github.io/luc_kodi.backups/pictures/Screenshot_20261214_233037_Kodi.jpg</icon>
+      <fanart>https://apoyotech.github.io/luc_kodi.backups/pictures/Screenshot_20261214_233037_Kodi.jpg</fanart>
+      <description>[COLOR ffc75453]Work with Debrid subscription only[/COLOR]</description>
+</build> 
+     
 
      
 <build>
